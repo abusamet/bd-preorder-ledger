@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m compileall -q bd_preorder_ledger tests
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - run: python -m bd_preorder_ledger audit examples/bookings.csv --batches examples/batches.csv --today 2026-12-21
