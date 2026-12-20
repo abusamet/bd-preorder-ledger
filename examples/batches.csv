@@ -1,0 +1,4 @@
+batch_id,product,moq,supplier_eta,status
+BAG-DEC,Imported tote bag,20,2026-12-18,open
+SHOE-DEC,Running shoes,10,2026-12-12,arrived
+WATCH-JAN,Smart watch,5,2027-01-08,open

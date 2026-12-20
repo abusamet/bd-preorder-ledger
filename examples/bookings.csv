@@ -1,0 +1,9 @@
+booking_id,batch_id,customer_name,phone,product,variant,qty,unit_price,delivery_charge,advance_paid,advance_method,booked_date,promised_eta,status,refund_paid,escrow,notes
+PO-001,BAG-DEC,Sample Customer A,01700000001,Imported tote bag,Beige,1,3200,80,320,bKash,2026-12-01,2026-12-20,confirmed,0,no,fictional sample
+PO-002,BAG-DEC,Sample Customer B,+8801800000002,Imported tote bag,Black,1,3200,80,1500,bKash,2026-12-02,2026-12-20,confirmed,0,no,over advance sample
+PO-003,BAG-DEC,Sample Customer C,01900000003,Imported tote bag,Beige,2,3200,80,648,Nagad,2026-11-20,2026-12-05,shipped_from_supplier,0,no,eta slipped sample
+PO-004,SHOE-DEC,Sample Customer D,01600000004,Running shoes,42,1,4500,100,460,bKash,2026-11-25,2026-12-15,arrived,0,no,balance due sample
+PO-005,SHOE-DEC,Sample Customer E,01500000005,Running shoes,43,1,4500,100,460,bKash,2026-11-26,2026-12-15,cancelled,0,no,refund due sample
+PO-006,SHOE-DEC,Sample Customer F,01300000006,Running shoes,41,1,4500,100,0,,2026-12-10,2026-12-28,confirmed,0,no,advance missing sample
+PO-007,BAG-DEC,Sample Customer A,8801700000001,Imported tote bag,Beige,1,3200,80,320,bKash,2026-12-03,2026-12-20,booked,0,no,duplicate sample
+PO-008,WATCH-JAN,Sample Customer G,01400000008,Smart watch,Black,1,6000,0,3000,escrow,2026-12-05,2027-01-10,confirmed,0,yes,escrow exempt sample
