@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#0b1f3a"/>
+<rect x="40" y="40" width="1120" height="440" rx="16" fill="#0e2a4d" stroke="#c9a227" stroke-width="2"/>
+<text x="75" y="105" font-family="monospace" font-size="25" fill="#e8c766">$ python -m bd_preorder_ledger audit examples/bookings.csv --today 2026-12-21</text>
+<text x="75" y="165" font-family="monospace" font-size="24" fill="#ffffff">Bookings: 8 (active 7)  Advance collected: Tk 6,708</text>
+<text x="75" y="215" font-family="monospace" font-size="24" fill="#ffffff">Refund due: Tk 460  Over-advance excess: Tk 1,172</text>
+<text x="75" y="265" font-family="monospace" font-size="24" fill="#ffffff">Balance due (arrived): Tk 4,140  ETA slipped: 1</text>
+<text x="75" y="335" font-family="monospace" font-size="24" fill="#ffb3b3">[HIGH] PO-002 over_advance *******0002</text>
+<text x="75" y="385" font-family="monospace" font-size="24" fill="#ffb3b3">[HIGH] PO-005 refund_due *******0005</text>
+<text x="75" y="435" font-family="monospace" font-size="24" fill="#c7d6ea">+ EN/BN customer drafts for every finding</text>
+</svg>

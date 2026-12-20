@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0b1f3a"/>
+<text x="40" y="48" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">How bd-preorder-ledger works</text>
+<rect x="40" y="100" width="200" height="110" rx="14" fill="#123a6b" stroke="#c9a227" stroke-width="2"/>
+<text x="140" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Bookings CSV</text>
+<text x="140" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#c7d6ea">phone, advance, ETA, status</text>
+<text x="258" y="162" font-family="Arial, sans-serif" font-size="28" fill="#e8c766">&#8594;</text>
+<rect x="272" y="100" width="200" height="110" rx="14" fill="#123a6b" stroke="#c9a227" stroke-width="2"/>
+<text x="372" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Normalize</text>
+<text x="372" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#c7d6ea">BD phone, Bangla digits</text>
+<text x="490" y="162" font-family="Arial, sans-serif" font-size="28" fill="#e8c766">&#8594;</text>
+<rect x="504" y="100" width="200" height="110" rx="14" fill="#123a6b" stroke="#c9a227" stroke-width="2"/>
+<text x="604" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Audit rules</text>
+<text x="604" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#c7d6ea">cap, refund, ETA, duplicate</text>
+<text x="722" y="162" font-family="Arial, sans-serif" font-size="28" fill="#e8c766">&#8594;</text>
+<rect x="736" y="100" width="200" height="110" rx="14" fill="#123a6b" stroke="#c9a227" stroke-width="2"/>
+<text x="836" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Batch summary</text>
+<text x="836" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#c7d6ea">MOQ fill, collected, due</text>
+<text x="954" y="162" font-family="Arial, sans-serif" font-size="28" fill="#e8c766">&#8594;</text>
+<rect x="968" y="100" width="200" height="110" rx="14" fill="#123a6b" stroke="#c9a227" stroke-width="2"/>
+<text x="1068" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Report + drafts</text>
+<text x="1068" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#c7d6ea">text / JSON / Markdown, EN/BN</text>
+<text x="40" y="265" font-family="Arial, sans-serif" font-size="18" fill="#c7d6ea">Offline and deterministic: your CSV in, findings out. No account, no API key, no customer data leaves your machine.</text>
+</svg>
